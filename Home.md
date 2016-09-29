@@ -1,6 +1,12 @@
 Bem-Vindo ao Wiki do sistema Folha-Pagamento!
 
 Deve conter:
+Usuários do sistema
+   - Nome
+   - Login
+   - Senha
+   - Funcionário( Caso não tenha sera considerado administrador )
+
 Configuração
    - Valor vale alimentação
    - Valor vale Transporte
