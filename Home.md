@@ -18,11 +18,11 @@ Configuração
    - Valor Adicional Noturno
    - Valor salario família( Por dependente)
 
-Cadastro de cargo de funcionários.
+Cargo de funcionários.
    - Nome do cargo
    - Salario  
 
-Cadastro de funcionários.
+Funcionários.
    - Nome
    - Cargo
    - Se recebe vale transporte
@@ -36,18 +36,19 @@ Cadastro de funcionários.
    - Adicional( Dado em valor, Somado ao salario base do cargo)
    - data da ultima ferias( Dia em que se iniciou).
 
-Cadastro de Faltas/extras.
+Banco de horas.
    - Dia/mês/ano corrente
    - horas/minutos
    - Falta/Extra
    - Percentual das horas
    - Qual funcionário
 
-Cadastro de desconto_acréscimos
+Tipo lançamento
    - Descrição
-   - Tipo(Desconto/Acréscimo)
+   - Tipo(Desconto/Acréscimo).
+   - Valor
 
-Cadastro de descontos/acrescimos(consumo, vale, ressarcir a empresa).
+Lançamento(consumo, vale, ressarcir a empresa).
    - Qual funcionário
    - Desconto/Acréscimo
    - Descrição( vir de acordo com a flag flDescontoAcrescimo em relação com a tabela tipo desconto_acréscimo)
