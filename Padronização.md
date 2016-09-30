@@ -1,9 +1,27 @@
+# Código
+## Classes
+   - Inicia Maiúsculo.
+   - Se for uma junção de palavras separar por "_".
+      - Segunda palavra inicia maiúsculo.
+
+## Funções e Métodos
+   - Minusculo.
+   - Singular.
+   - Se for uma junção de palavras separar por "_"(evitar).
+
+## Variáveis
+   - Minusculo.
+   - Singular.
+      - Se for um array plural.
+   - Se for uma junção de palavras separar por "_".
+
+# Banco de dados
 ## Entidades
    - Prefixo com sigla do tipo do objeto:
       - Tabela: TB
       - View: WV
    - Plural
-   - Quando relacional separar por _ o nome das tabelas ( Cargo_Usuarios)
+   - Quando relacional separar por "_" o nome das tabelas ( Cargo_Usuarios)
       - Usar o conceito 1 para muitos, muitos para muitos para definir se sera plural ou singular
 
 ## Campos
@@ -24,7 +42,7 @@
    - Campos flag(bandeira) FLINDICADOR
       - Exemplo: FLTIPO, FLAPLICA, FLATIVO
 
-## Procedures
+## Procedimentos( Procedures/Function/Trigger)
    - Prefixo com sigla do tipo do objeto: PR
    - Nome IDENTIFICAÇÃO
       - Exemplo: PRIMPORTA, PRCALCULAIDADE, PREXPORTA, PRULTIMACOMPRA
