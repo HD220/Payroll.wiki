@@ -1,6 +1,6 @@
 Bem-Vindo ao Wiki do sistema Folha-Pagamento!
 
-<object data="/Folha-Pagamento/payroll.pdf" type="application/pdf">
+<object data="Payroll.pdf" type="application/pdf">
     <p>Seu navegador não tem um plugin pra PDF</p>
 </object>
 
