@@ -1,6 +1,6 @@
 Bem-Vindo ao Wiki do sistema Folha-Pagamento!
 
-<object data="https://github.com/HD220/Folha-Pagamento/blob/master/Payroll.pdf" type="application/pdf">
+<object data="https://raw.githubusercontent.com/HD220/Folha-Pagamento/942fd76c743eac71bcd234847d51147dd06cd890/Payroll.pdf" type="application/pdf">
   Mockup: <a href="https://github.com/HD220/Folha-Pagamento/blob/master/Payroll.pdf">Aqui</a>
 </object>
 
