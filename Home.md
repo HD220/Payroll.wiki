@@ -1,78 +1,103 @@
-Bem-Vindo ao Wiki do sistema Folha-Pagamento!
+Bem-Vindo ao Wiki do sistema Payroll!
 
 <object data="https://raw.githubusercontent.com/HD220/Folha-Pagamento/942fd76c743eac71bcd234847d51147dd06cd890/Payroll.pdf" type="application/pdf">
   Mockup: <a href="https://github.com/HD220/Folha-Pagamento/blob/master/Payroll.pdf">Aqui</a>
 </object>
 
-Deve conter:
+**Deve conter:**
+
 Usuários do sistema
    - Nome
    - Login
    - Senha
-   - Funcionário( Caso não tenha sera considerado administrador )
+   - Nível de acesso(A/F)
 
-Configuração
-   - Valor vale alimentação
-   - Valor vale Transporte
-   - Hora pico inicio
-   - Hora pico fim
-   - Valor Adicional pico
-   - Hora adicional noturno inicio
-   - Hora adicional noturno fim
-   - Valor Adicional Noturno
-   - Valor salario família( Por dependente)
+Empresa
+   - Nome
+   - Nome curto
+  
+Parâmetro
+   - Nome
+   - Descrição
+
+Valor parâmetro
+   - Empresa
+   - Valor
 
 Cargo de funcionários.
+   - Empresa
    - Nome do cargo
-   - Salario  
+   - Descrição
+   - Salario adicional
 
-Funcionários.
+Turnos
+   - Nome
+   - Hora um
+   - Hora dois
+   - Hora tres
+   - Hora quatro
+   - Pico (S/N)
+
+Funcionários
+   - Empresa
    - Nome
    - Cargo
-   - Se recebe vale transporte
-   - Se recebe vale alimentação
-   - Hora inicio jornada
-   - Hora Fim jornada
-   - Hora inicio intervalo(Almoço)
-   - Hora fim intervalo(Almoço)
-   - Dependentes
-   - Data Contrato
+   - Turno
+   - Nº Dependentes
+   - Data contrato
+   - Data nascimento
+   - Data treinamento
+   - Data demissão
+   - Data venc carteira saúde
+   - Dados de contato(Telefones, E-mails, Skype)
+   - Dias preferencia de folga(Dom, Seg, Ter, Qua, Qui, Sex, Sab)(S/N; S/N; S/N; S/N; S/N; S/N; S/N)
+   - Folguista (S/N)
    - Adicional( Dado em valor, Somado ao salario base do cargo)
-   - data da ultima ferias( Dia em que se iniciou).
+   - Endereço
 
-Banco de horas.
-   - Dia/mês/ano corrente
-   - horas/minutos
-   - Falta/Extra
-   - Percentual das horas
-   - Qual funcionário
-
-Tipo lançamento
+Contatos
    - Descrição
-   - Tipo(Desconto/Acréscimo).
+   - Tipo(Telefone, E-mail, Skype, Face, etc)
    - Valor
 
-Lançamento(consumo, vale, ressarcir a empresa).
+Endereços
+   - CEP
+   - Logradouro
+   - Complemento
+   - Numero
+   - Bairro
+   - Cidade
+   - Estado
+
+Produtos
+   - Nome
+   - Valor custo
+
+Lançamento(consumo, vale, quebra de produto).
    - Qual funcionário
-   - Desconto/Acréscimo
-   - Descrição( vir de acordo com a flag flDescontoAcrescimo em relação com a tabela tipo desconto_acréscimo)
+   - Receita/Despesa
+   - Desconta(S/N)
+   - Índice( Ou quantidade)
+   - Descrição( Pode receber o nome do produto)
    - Valor
-   - Dia/mês/ano
+   - Data
 
+Escala de folgas
+   - Funcionário folgante
+   - Funcionário cobridor da folga
+   - Data
+   - Hora um
+   - Hora dois
+   - Hora três
+   - Hora quatro
 
 Sistema deve gerar a folha de pagamento do funcionário.
-   - Para gerar a folha: Qual funcionário, que mês(traz o mês atual por padrão)
-   - Sistema deve calcular o salario liquido.
-   - Realiza os descontos: dos consumos, dias falta, imposto de renda
-   - Sistema deve permitir cadastrar um novo desconto/acréscimo( Este deve ser registrado na tabela desconto_acréscimo)
-   - Trazer para impressão também os consumos em lista por dia.
+  - Inserir as horas extras / Horas faltas
+  - Gerar o salario liquido especificando os créditos e dos débitos
 
-Conter também relatórios.
-   - Pagamentos por funcionário,cargo,mês( traz total ).
-   - Acréscimos/descontos por funcionário,cargo,mês( traz total ).
-   - Horas trabalhadas/falta por funcionário/cargo/mês.
 
-Relatórios devem conter gráficos.
+Sistema deve permitir o cadastro escala de folgas.
+
 
 No dashboard(Pagina inicial), exibir informações generalizadas.
    - Pagamentos por mês
@@ -80,3 +105,5 @@ No dashboard(Pagina inicial), exibir informações generalizadas.
    - Horas extras e valor
    - Valor calculado do total para pagamento
    - Funcionários que devem pegar ferias
+   - Aniversariantes do mês
+   - Carteira de saúde que vencem no mês
