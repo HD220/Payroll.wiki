@@ -1,6 +1,32 @@
-- Por padrão o usuário login = FOLHAADM, senha=FOLHACLI estará criado.
-- Somente usuário conectado e administrador pode criar outro usuário.
-- Somente administrador pode editar o valor dos parâmetros
-- Somente administrador pode modificar campos de valor (Exceto no lançamento de financeiro)
-- Permite alteração da senha do usuário conectado.
-- Em caso de perca da senha do usuário FOLHAADM, é possível resetar, inserindo login= FOLHARESET, senha=FOLHARESET.
+## Usuários
+Acesso pela barra superior.
+
+***
+### Campos:
+
+* **Nome** - Nome do usuário a ser cadastrado.
+
+* **Usuário** - Nome que será usado no login.
+
+* **Senha** - Senha de acesso ao sistema.
+
+* **Nível de acesso** - _**Administrador:**_ total acesso ao sistema. **|** _**Funcionário:**_ Sem permissão para alterar campos de configuração de valor financeiro.
+
+***
+
+### Criar usuário: 
+- Clicar no botão **Novo**, preencher os campos e clicar no botão **Criar**.
+- Para cancelar basta clicar no **X** (canto superior direito da tela) ou em qualquer parte fora da tela de cadastro.
+
+**Atenção!**
+Campo **Usuário** não poderá ser alterado posteriormente.
+
+### Editar usuário: 
+- Clicar no ícone que se encontra na coluna **Editar** referente ao usuário que deseja alterar. 
+- Uma tela se abrirá trazendo as informações. Alterar o que deseja e clicar no botão **Salvar**. 
+
+**Atenção!**
+Para não alterar a senha o campo **Senha** deverá permanecer vazio.
+
+### Inativar usuário:
+- Clicar no ícone de editar e desmarcar a opção **Ativo** (canto superior direito da tela de edição).
