@@ -9,13 +9,13 @@ Acesso pela barra superior.
 
 * **Nome** - Nome do turno a ser cadastrado.
 
-* **Hora um** - Horário de entrada do 1º turno.
+* **Hora um** - Horário de entrada do 1º período.
 
-* **Hora dois** - Horário de saída do 1º turno.
+* **Hora dois** - Horário de saída do 1º período.
 
-* **Hora três** - Horário de entrada do 2º turno.
+* **Hora três** - Horário de entrada do 2º período.
 
-* **Hora quatro** - Horário de saída do 2º turno.
+* **Hora quatro** - Horário de saída do 2º período.
 
 * **Pico** - Define se o turno habilita adicional de pico para o funcionário.
 
