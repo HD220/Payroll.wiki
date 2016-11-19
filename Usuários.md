@@ -30,3 +30,6 @@ Para não alterar a senha o campo **Senha** deverá permanecer vazio.
 
 ### Inativar usuário:
 - Clicar no ícone de editar e desmarcar a opção **Ativo** (canto superior direito da tela de edição).
+
+(http://lovalhost:85/usuario)[Usuario]
+
