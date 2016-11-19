@@ -1,6 +1,6 @@
 ## Usuários
 Acesso pela barra superior.
-
+Url: /usuario
 ***
 ### Campos:
 
@@ -30,6 +30,3 @@ Para não alterar a senha o campo **Senha** deverá permanecer vazio.
 
 ### Inativar usuário:
 - Clicar no ícone de editar e desmarcar a opção **Ativo** (canto superior direito da tela de edição).
-
-
-[Usuario](http://localhost:85/usuario)
