@@ -5,7 +5,7 @@ Acesso pela barra superior.
 
 ### Campos:
 
-* **Empresa** - Empresa vinculada ao turno.
+* **Empresa** - Empresa da sessão.
 
 * **Nome** - Nome do turno a ser cadastrado.
 
