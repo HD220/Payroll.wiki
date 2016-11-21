@@ -5,7 +5,7 @@ Acesso pela barra superior.
 
 ### Campos:
 
-* **Empresa** - Empresa vinculada ao cargo.
+* **Empresa** - Empresa da sessão.
 
 * **Nome** - Nome do cargo a ser cadastrado.
 
